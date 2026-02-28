@@ -1,0 +1,37 @@
+{
+  "name": "node-oauth-boilerplate",
+  "version": "1.0.0",
+  "description": "Boilerplate de autenticación OAuth con Node.js, Express y MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "oauth",
+    "google",
+    "facebook",
+    "nodejs",
+    "express",
+    "mongodb",
+    "sendgrid",
+    "newrelic"
+  ],
+  "author": "Tu Nombre",
+  "license": "ISC",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.2.3",
+    "newrelic": "^13.14.0",
+    "passport": "^0.7.0",
+    "passport-facebook": "^3.0.0",
+    "passport-google-oauth20": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
